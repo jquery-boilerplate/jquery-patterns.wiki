@@ -1,4 +1,6 @@
-jQuery UI Widget Factory Bridge Pattern
+# jQuery UI Widget Factory Bridge Pattern
+
+> From [Learning JavaScript Design Patterns](http://addyosmani.com/resources/essentialjsdesignpatterns/book/), a book by Addy Osmani.
 
 If you liked the idea of generating plugins based on objects in the last design pattern, then you might be interested in a method found in the jQuery UI Widget Factory called `$.widget.bridge`.
 
