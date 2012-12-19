@@ -17,7 +17,7 @@ This jQuery UI Widget Factory pattern covers almost all of the supported default
 
 ## Further Reading
 
-[The jQuery UI Widget Factory](http://ajpiano.com/widgetfactory/#slide1)
-[“Introduction to Stateful Plugins and the Widget Factory”](http://msdn.microsoft.com/en-us/scriptjunkie/ff706600), Doug Neiner
-[“Widget Factory” (explained)](http://wiki.jqueryui.com/w/page/12138135/Widget%20factory), Scott Gonzalez
-[“Understanding jQuery UI Widgets: A Tutorial”,](http://bililite.com/blog/understanding-jquery-ui-widgets-a-tutorial/) Hacking at 0300
+* [The jQuery UI Widget Factory](http://ajpiano.com/widgetfactory/#slide1)
+* [“Introduction to Stateful Plugins and the Widget Factory”](http://msdn.microsoft.com/en-us/scriptjunkie/ff706600), Doug Neiner
+* [“Widget Factory” (explained)](http://wiki.jqueryui.com/w/page/12138135/Widget%20factory), Scott Gonzalez
+* [“Understanding jQuery UI Widgets: A Tutorial”,](http://bililite.com/blog/understanding-jquery-ui-widgets-a-tutorial/) Hacking at 0300
