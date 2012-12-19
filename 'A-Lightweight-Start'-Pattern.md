@@ -1,4 +1,6 @@
-## 'A Lightweight Start' Pattern
+# 'A Lightweight Start' Pattern
+
+> From [Learning JavaScript Design Patterns](http://addyosmani.com/resources/essentialjsdesignpatterns/book/), a book by Addy Osmani.
 
 Let’s begin our deeper look at plugin patterns with something basic that follows best practices (including those in the jQuery plugin-authoring guide). This pattern is ideal for developers who are either new to plugin development or who just want to achieve something simple (such as a utility plugin). *A Lightweight Start* uses the following:
 
