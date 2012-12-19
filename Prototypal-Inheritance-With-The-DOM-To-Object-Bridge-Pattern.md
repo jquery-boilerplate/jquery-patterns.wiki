@@ -11,3 +11,13 @@ The benefit is that testing our plugins code becomes significantly easier and we
 In Sexton’s article on this topic, he implemented a bridge that enables us to attach our general logic to a particular plugin, which we’ve implemented in the pattern below.
 
 One of the other advantages of this pattern is that we don’t have to constantly repeat the same plugin initialization code, thus ensuring that the concepts behind DRY development are maintained. Some developers might also find this pattern easier to read than others.
+
+1. **[Code](https://github.com/jquery-boilerplate/patterns/blob/master/patterns/jquery.prototypal-inheritance.plugin-boilerplate.js)**
+2. **[Usage](https://github.com/jquery-boilerplate/patterns/blob/master/index-prototypal-inheritance.html)**
+
+### Further Reading
+
+* “[Using Inheritance Patterns To Organize Large jQuery Applications](http://alexsexton.com/?p=51),” Alex Sexton
+* “[How to Manage Large Applications With jQuery or Whatever](http://www.slideshare.net/SlexAxton/how-to-manage-large-jquery-apps)” (further discussion), Alex Sexton
+* “[Practical Example of the Need for Prototypal Inheritance](http://blog.bigbinary.com/2010/03/12/pratical-example-of-need-for-prototypal-inheritance.html),” Neeraj Singh
+* “[Prototypal Inheritance in JavaScript](http://javascript.crockford.com/prototypal.html),” Douglas Crockford
