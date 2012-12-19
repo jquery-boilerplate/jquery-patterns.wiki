@@ -34,13 +34,28 @@ An alternative way to write this pattern would be to use `jQuery.extend()`, whic
 })( jQuery );
 ```
 
-We have now reviewed some jQuery plugin fundamentals, but a lot more could be done to take this further. A Lightweight Start is the first complete plugin design pattern we’ll be exploring and it covers some best practices that we can use for basic everyday plugin development, taking into account common gotchas worth applying.
+We have now reviewed some jQuery plugin fundamentals, but a lot more could be done to take this further. *A Lightweight Start* is the first complete plugin design pattern we’ll be exploring and it covers some best practices that we can use for basic everyday plugin development, taking into account common gotchas worth applying.
 
 ### Note
 
 While most of the patterns below will be explained, I recommend reading through the comments in the code, because they will offer more insight into why certain best practices are applied.
 
 I should also mention that none of this would be possible without the previous work, input and advice of other members of the jQuery community. I’ve listed them inline with each pattern so that one can read up on their individual work if interested.
+
+## 'A Lightweight Start' Pattern
+
+Let’s begin our deeper look at plugin patterns with something basic that follows best practices (including those in the jQuery plugin-authoring guide). This pattern is ideal for developers who are either new to plugin development or who just want to achieve something simple (such as a utility plugin). *A Lightweight Start* uses the following:
+
+* Common best practices such as a semi-colon placed before the functions invocation (we'll go through why in the comments below)
+* `window, document, undefined` passed in as arguments.
+* A basic defaults object.
+* A simple plugin constructor for logic related to the initial creation and the assignment of the element to * work with.
+* Extending the options with defaults.
+* A lightweight wrapper around the constructor, which helps to avoid issues such as multiple instantiations.
+* Adherence to the jQuery core style guidelines for maximized readability.
+
+1. **[Code](https://github.com/jquery-boilerplate/boilerplate/blob/master/jquery.boilerplate.js)**
+2. **[Usage](https://github.com/jquery-boilerplate/patterns/blob/master/index-basic-plugin.html)**
 
 ## “Complete” Widget Factory Pattern
 
