@@ -46,3 +46,4 @@ I should also mention that none of this would be possible without the previous w
 * **[“Complete” Widget Factory Pattern](https://github.com/jquery-boilerplate/patterns/wiki/%E2%80%9CComplete%E2%80%9D-Widget-Factory-Pattern)**
 * **[Nested Namespacing Plugin Pattern](https://github.com/jquery-boilerplate/patterns/wiki/Nested-Namespacing-Plugin-Pattern)**
 * **[Custom Events Plugin Pattern (With The Widget factory)](https://github.com/jquery-boilerplate/patterns/wiki/Custom-Events-Plugin-Pattern-(With-The-Widget-factory))**
+* **[Prototypal Inheritance With The DOM To Object Bridge Pattern](https://github.com/jquery-boilerplate/patterns/wiki/Prototypal-Inheritance-With-The-DOM-To-Object-Bridge-Pattern)**
