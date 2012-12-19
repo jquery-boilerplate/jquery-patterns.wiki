@@ -57,6 +57,14 @@ Let’s begin our deeper look at plugin patterns with something basic that follo
 1. **[Code](https://github.com/jquery-boilerplate/boilerplate/blob/master/jquery.boilerplate.js)**
 2. **[Usage](https://github.com/jquery-boilerplate/patterns/blob/master/index-basic-plugin.html)**
 
+### Further Reading
+
+[Plugins/Authoring](http://docs.jquery.com/Plugins/Authoring), jQuery
+“[Signs of a Poorly Written jQuery Plugin](http://remysharp.com/2010/06/03/signs-of-a-poorly-written-jquery-plugin/),” Remy Sharp
+“[How to Create Your Own jQuery Plugin](http://msdn.microsoft.com/en-us/scriptjunkie/ff608209),” Elijah Manor
+“[Style in jQuery Plugins and Why It Matters](http://msdn.microsoft.com/en-us/scriptjunkie/ff696759),” Ben Almon
+“[Create Your First jQuery Plugin, Part 2](http://enterprisejquery.com/2010/07/create-your-first-jquery-plugin-part-2-revising-your-plugin/),” Andrew Wirick
+
 ## “Complete” Widget Factory Pattern
 
 While the jQuery plugin authoring guide is a great introduction to plugin development, it doesn't help obscure away common plugin plumbing tasks that we have to deal with on a regular basis.
@@ -75,6 +83,6 @@ This jQuery UI Widget Factory pattern covers almost all of the supported default
 ### Further Reading
 
 * [The jQuery UI Widget Factory](http://ajpiano.com/widgetfactory/#slide1)
-* [“Introduction to Stateful Plugins and the Widget Factory”](http://msdn.microsoft.com/en-us/scriptjunkie/ff706600), Doug Neiner
-* [“Widget Factory” (explained)](http://wiki.jqueryui.com/w/page/12138135/Widget%20factory), Scott Gonzalez
-* [“Understanding jQuery UI Widgets: A Tutorial”,](http://bililite.com/blog/understanding-jquery-ui-widgets-a-tutorial/) Hacking at 0300
+* "[Introduction to Stateful Plugins and the Widget Factory](http://msdn.microsoft.com/en-us/scriptjunkie/ff706600)," Doug Neiner
+* "[Widget Factory](http://wiki.jqueryui.com/w/page/12138135/Widget%20factory)" (explained), Scott Gonzalez
+* "[Understanding jQuery UI Widgets: A Tutorial](http://bililite.com/blog/understanding-jquery-ui-widgets-a-tutorial/),” Hacking at 0300
