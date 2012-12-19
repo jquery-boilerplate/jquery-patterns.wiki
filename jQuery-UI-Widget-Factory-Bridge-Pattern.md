@@ -12,3 +12,10 @@ Moreover, `$.widget.bridge` provides access to a number of other capabilities, i
 * Options can be altered post-initialization.
 
 For further information on how to use this pattern, please see the inline comments below:
+
+1. **[Code](https://github.com/jquery-boilerplate/patterns/blob/master/patterns/jquery.widget-factory.bridge.boilerplate.js)**
+2. **[Usage](https://github.com/jquery-boilerplate/patterns/blob/master/index-widget-factory-bridge.html)**
+
+### Further Reading
+
+* “[Using $.widget.bridge Outside of the Widget Factory](http://erichynds.com/jquery/using-jquery-ui-widget-factory-bridge/),” Eric Hynds
