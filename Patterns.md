@@ -42,5 +42,5 @@ While most of the patterns below will be explained, I recommend reading through 
 
 I should also mention that none of this would be possible without the previous work, input and advice of other members of the jQuery community. I’ve listed them inline with each pattern so that one can read up on their individual work if interested.
 
-* ['A Lightweight Start' Pattern](https://github.com/jquery-boilerplate/patterns/wiki/'A-Lightweight-Start'-Pattern)
-* [“Complete” Widget Factory Pattern](https://github.com/jquery-boilerplate/patterns/wiki/%E2%80%9CComplete%E2%80%9D-Widget-Factory-Pattern)
+* **['A Lightweight Start' Pattern](https://github.com/jquery-boilerplate/patterns/wiki/'A-Lightweight-Start'-Pattern)**
+* **[“Complete” Widget Factory Pattern](https://github.com/jquery-boilerplate/patterns/wiki/%E2%80%9CComplete%E2%80%9D-Widget-Factory-Pattern)**
