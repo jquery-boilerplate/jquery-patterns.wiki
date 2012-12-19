@@ -1,4 +1,4 @@
-# Patterns
+# jQuery Plugin Patterns
 
 > From [Learning JavaScript Design Patterns](http://addyosmani.com/resources/essentialjsdesignpatterns/book/), a book by Addy Osmani.
 
