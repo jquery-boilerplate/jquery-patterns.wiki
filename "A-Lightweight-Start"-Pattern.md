@@ -1,4 +1,4 @@
-# 'A Lightweight Start' Pattern
+# "A Lightweight Start" Pattern
 
 > From [Learning JavaScript Design Patterns](http://addyosmani.com/resources/essentialjsdesignpatterns/book/), a book by Addy Osmani.
 
