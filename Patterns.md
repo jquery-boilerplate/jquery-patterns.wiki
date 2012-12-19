@@ -59,11 +59,11 @@ Let’s begin our deeper look at plugin patterns with something basic that follo
 
 ### Further Reading
 
-[Plugins/Authoring](http://docs.jquery.com/Plugins/Authoring), jQuery
-“[Signs of a Poorly Written jQuery Plugin](http://remysharp.com/2010/06/03/signs-of-a-poorly-written-jquery-plugin/),” Remy Sharp
-“[How to Create Your Own jQuery Plugin](http://msdn.microsoft.com/en-us/scriptjunkie/ff608209),” Elijah Manor
-“[Style in jQuery Plugins and Why It Matters](http://msdn.microsoft.com/en-us/scriptjunkie/ff696759),” Ben Almon
-“[Create Your First jQuery Plugin, Part 2](http://enterprisejquery.com/2010/07/create-your-first-jquery-plugin-part-2-revising-your-plugin/),” Andrew Wirick
+* [Plugins/Authoring](http://docs.jquery.com/Plugins/Authoring), jQuery
+* “[Signs of a Poorly Written jQuery Plugin](http://remysharp.com/2010/06/03/signs-of-a-poorly-written-jquery-plugin/),” Remy Sharp
+* “[How to Create Your Own jQuery Plugin](http://msdn.microsoft.com/en-us/scriptjunkie/ff608209),” Elijah Manor
+* “[Style in jQuery Plugins and Why It Matters](http://msdn.microsoft.com/en-us/scriptjunkie/ff696759),” Ben Almon
+* “[Create Your First jQuery Plugin, Part 2](http://enterprisejquery.com/2010/07/create-your-first-jquery-plugin-part-2-revising-your-plugin/),” Andrew Wirick
 
 ## “Complete” Widget Factory Pattern
 
