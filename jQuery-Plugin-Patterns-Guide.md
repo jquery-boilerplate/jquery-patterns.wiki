@@ -42,8 +42,9 @@ While most of the patterns below will be explained, I recommend reading through 
 
 I should also mention that none of this would be possible without the previous work, input and advice of other members of the jQuery community. I’ve listed them inline with each pattern so that one can read up on their individual work if interested.
 
-* **["A Lightweight Start" Pattern](https://github.com/jquery-boilerplate/patterns/wiki/'A-Lightweight-Start'-Pattern)**
-* **[“Complete” Widget Factory Pattern](https://github.com/jquery-boilerplate/patterns/wiki/%E2%80%9CComplete%E2%80%9D-Widget-Factory-Pattern)**
+1. **["A Lightweight Start" Pattern](https://github.com/jquery-boilerplate/patterns/wiki/'A-Lightweight-Start'-Pattern)**
+2. **[“Complete” Widget Factory Pattern](https://github.com/jquery-boilerplate/patterns/wiki/%E2%80%9CComplete%E2%80%9D-Widget-Factory-Pattern)**
 * **[Nested Namespacing Plugin Pattern](https://github.com/jquery-boilerplate/patterns/wiki/Nested-Namespacing-Plugin-Pattern)**
-* **[Custom Events Plugin Pattern (With The Widget factory)](https://github.com/jquery-boilerplate/patterns/wiki/Custom-Events-Plugin-Pattern-(With-The-Widget-factory))**
-* **[Prototypal Inheritance With The DOM To Object Bridge Pattern](https://github.com/jquery-boilerplate/patterns/wiki/Prototypal-Inheritance-With-The-DOM-To-Object-Bridge-Pattern)**
+3. **[Custom Events Plugin Pattern (With The Widget factory)](https://github.com/jquery-boilerplate/patterns/wiki/Custom-Events-Plugin-Pattern-(With-The-Widget-factory))**
+4. **[Prototypal Inheritance With The DOM To Object Bridge Pattern](https://github.com/jquery-boilerplate/patterns/wiki/Prototypal-Inheritance-With-The-DOM-To-Object-Bridge-Pattern)**
+5. **[jQuery UI Widget Factory Bridge Pattern](https://github.com/jquery-boilerplate/patterns/wiki/jQuery-UI-Widget-Factory-Bridge-Pattern)**
