@@ -1,4 +1,4 @@
-> **Learning JavaScript Design Patterns** A book by Addy Osmani
+> **Learning JavaScript Design Patterns**, a book by Addy Osmani.
 
 While the jQuery plugin authoring guide is a great introduction to plugin development, it doesn't help obscure away common plugin plumbing tasks that we have to deal with on a regular basis.
 
