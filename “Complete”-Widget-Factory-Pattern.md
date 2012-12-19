@@ -11,3 +11,6 @@ Stateful plugins help us keep track of their current state, also allowing us to 
 One of the great things about the Widget Factory is that the majority of the jQuery UI library actually uses it as a base for its components. This means that if we’re looking for further guidance on structure beyond this pattern, we won’t have to look beyond the jQuery UI repository on GitHub (https://github.com/jquery/jquery-ui).
 
 This jQuery UI Widget Factory pattern covers almost all of the supported default factory methods, including triggering events. As per the last pattern, comments are included for all of the methods used and further guidance is given in the inline comments.
+
+1. [Code](https://github.com/jquery-boilerplate/patterns/blob/master/patterns/jquery.widget-factory.plugin-boilerplate.js)
+2. [Usage](https://github.com/jquery-boilerplate/patterns/blob/master/index-widget-factory-plugin-boilerplate.html)
