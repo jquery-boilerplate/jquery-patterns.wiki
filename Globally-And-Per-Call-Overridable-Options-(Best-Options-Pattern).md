@@ -1,5 +1,7 @@
 # Globally And Per Call Overridable Options (Best Options Pattern) 
 
+> From [Learning JavaScript Design Patterns](http://addyosmani.com/resources/essentialjsdesignpatterns/book/), a book by Addy Osmani.
+
 For our next pattern, we’ll look at an optimal approach to configuring options and defaults for a plugin. The way most of us are probably familiar with defining plugin options is to pass through an object literal of defaults to `$.extend()`, as demonstrated in our basic plugin boilerplate.
 
 If, however, we’re working with a plugin with many customizable options that we would like users to be able to override either globally or on a per-call level, then we can structure things a little more optimally.
