@@ -44,8 +44,9 @@ I should also mention that none of this would be possible without the previous w
 
 ### 1. **["A Lightweight Start" Pattern](https://github.com/jquery-boilerplate/patterns/wiki/'A-Lightweight-Start'-Pattern)**
 ### 2. **[“Complete” Widget Factory Pattern](https://github.com/jquery-boilerplate/patterns/wiki/%E2%80%9CComplete%E2%80%9D-Widget-Factory-Pattern)**
-* **[Nested Namespacing Plugin Pattern](https://github.com/jquery-boilerplate/patterns/wiki/Nested-Namespacing-Plugin-Pattern)**
-3. **[Custom Events Plugin Pattern (With The Widget factory)](https://github.com/jquery-boilerplate/patterns/wiki/Custom-Events-Plugin-Pattern-(With-The-Widget-factory))**
-4. **[Prototypal Inheritance With The DOM To Object Bridge Pattern](https://github.com/jquery-boilerplate/patterns/wiki/Prototypal-Inheritance-With-The-DOM-To-Object-Bridge-Pattern)**
-5. **[jQuery UI Widget Factory Bridge Pattern](https://github.com/jquery-boilerplate/patterns/wiki/jQuery-UI-Widget-Factory-Bridge-Pattern)**
-6. **[jQuery Mobile Widgets With The Widget Factory](https://github.com/jquery-boilerplate/patterns/wiki/jQuery-Mobile-Widgets-With-The-Widget-Factory)**
+### 3. **[Nested Namespacing Plugin Pattern](https://github.com/jquery-boilerplate/patterns/wiki/Nested-Namespacing-Plugin-Pattern)**
+### 4. **[Custom Events Plugin Pattern (With The Widget factory)](https://github.com/jquery-boilerplate/patterns/wiki/Custom-Events-Plugin-Pattern-(With-The-Widget-factory))**
+### 5. **[Prototypal Inheritance With The DOM To Object Bridge Pattern](https://github.com/jquery-boilerplate/patterns/wiki/Prototypal-Inheritance-With-The-DOM-To-Object-Bridge-Pattern)**
+### 6. **[jQuery UI Widget Factory Bridge Pattern](https://github.com/jquery-boilerplate/patterns/wiki/jQuery-UI-Widget-Factory-Bridge-Pattern)**
+### 7. **[jQuery Mobile Widgets With The Widget Factory](https://github.com/jquery-boilerplate/patterns/wiki/jQuery-Mobile-Widgets-With-The-Widget-Factory)**
+### 8. **[RequireJS And The jQuery UI Widget Factory](https://github.com/jquery-boilerplate/patterns/wiki/RequireJS-And-The-jQuery-UI-Widget-Factory)**
