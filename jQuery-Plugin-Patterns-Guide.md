@@ -50,3 +50,4 @@ I should also mention that none of this would be possible without the previous w
 ### 6. **[jQuery UI Widget Factory Bridge Pattern](https://github.com/jquery-boilerplate/patterns/wiki/jQuery-UI-Widget-Factory-Bridge-Pattern)**
 ### 7. **[jQuery Mobile Widgets With The Widget Factory](https://github.com/jquery-boilerplate/patterns/wiki/jQuery-Mobile-Widgets-With-The-Widget-Factory)**
 ### 8. **[RequireJS And The jQuery UI Widget Factory](https://github.com/jquery-boilerplate/patterns/wiki/RequireJS-And-The-jQuery-UI-Widget-Factory)**
+### 9. **[Globally And Per Call Overridable Options (Best Options Pattern)](https://github.com/jquery-boilerplate/patterns/wiki/Globally-And-Per-Call-Overridable-Options-(Best-Options-Pattern))**
