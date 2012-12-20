@@ -48,3 +48,4 @@ I should also mention that none of this would be possible without the previous w
 3. **[Custom Events Plugin Pattern (With The Widget factory)](https://github.com/jquery-boilerplate/patterns/wiki/Custom-Events-Plugin-Pattern-(With-The-Widget-factory))**
 4. **[Prototypal Inheritance With The DOM To Object Bridge Pattern](https://github.com/jquery-boilerplate/patterns/wiki/Prototypal-Inheritance-With-The-DOM-To-Object-Bridge-Pattern)**
 5. **[jQuery UI Widget Factory Bridge Pattern](https://github.com/jquery-boilerplate/patterns/wiki/jQuery-UI-Widget-Factory-Bridge-Pattern)**
+6. **[jQuery Mobile Widgets With The Widget Factory](https://github.com/jquery-boilerplate/patterns/wiki/jQuery-Mobile-Widgets-With-The-Widget-Factory)**
