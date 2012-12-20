@@ -1,4 +1,4 @@
-# Globally And Per Call Overridable Options (Best Options Pattern) 
+# "Best Options Pattern" Globally And Per Call Overridable Options
 
 > From [Learning JavaScript Design Patterns](http://addyosmani.com/resources/essentialjsdesignpatterns/book/), a book by Addy Osmani.
 
