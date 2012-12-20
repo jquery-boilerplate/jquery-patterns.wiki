@@ -1,6 +1,8 @@
-# jQuery Plugin Patterns Guide
+# Home
 
 > From [Learning JavaScript Design Patterns](http://addyosmani.com/resources/essentialjsdesignpatterns/book/), a book by Addy Osmani.
+
+## jQuery Plugin Patterns Guide
 
 jQuery plugins have few concrete rules, which is one of the reasons for the incredible diversity in how they are implemented across the community. At the most basic level, we can write a plugin simply by adding a new function property to jQuery’s `jQuery.fn` object, as follows:
 
