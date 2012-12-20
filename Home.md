@@ -1,0 +1,1 @@
+Check [jQuery Plugin Patterns Guide](https://github.com/jquery-boilerplate/patterns/wiki/jQuery-Plugin-Patterns-Guide).
