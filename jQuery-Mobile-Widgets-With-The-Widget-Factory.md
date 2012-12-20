@@ -19,7 +19,7 @@ The mobile-optimized widget below has a number of interesting differences than t
 
 We can also self-initialize this widget whenever a new page in jQuery Mobile is created. jQuery Mobile's page plugin dispatches a create event when a jQuery Mobile page (found via the `data-role="page"` attribute) is first initialized. We can listen for that event (called "pagecreate") and run our plugin automatically whenever a new page is created.
 
-```
+```javascript
 $(document).on("pagecreate", function ( e ) {
     // In here, e.target refers to the page that was created 
     // (it's the target of the pagecreate event)
