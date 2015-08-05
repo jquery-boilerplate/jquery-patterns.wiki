@@ -15,7 +15,7 @@ The mobile-optimized widget below has a number of interesting differences than t
 * Guidelines are also provided in comment form for applying our plugin methods on `pagecreate` as well as for selecting the plugin application via data roles and data attributes.
 
 1. **[Code](https://github.com/jquery-boilerplate/patterns/blob/master/patterns/jquery.widget-factory.plugin-boilerplate.js)**
-2. **[Usage](https://github.com/jquery-boilerplate/patterns/blob/master/index-widget-factory-mobile.html)**
+2. **[Usage](https://github.com/jquery-boilerplate/jquery-patterns/blob/master/demos/index-widget-factory-mobile.html)**
 
 We can also self-initialize this widget whenever a new page in jQuery Mobile is created. jQuery Mobile's page plugin dispatches a create event when a jQuery Mobile page (found via the `data-role="page"` attribute) is first initialized. We can listen for that event (called "pagecreate") and run our plugin automatically whenever a new page is created.
 
