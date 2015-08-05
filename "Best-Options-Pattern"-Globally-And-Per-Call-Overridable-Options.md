@@ -9,7 +9,7 @@ If, however, we’re working with a plugin with many customizable options that w
 Instead, by referring to an options object defined within the plugin namespace explicitly (for example, `$fn.pluginName.options`) and merging this with any options passed through to the plugin when it is initially invoked, users have the option of either passing options through during plugin initialization or overriding options outside of the plugin (as demonstrated here).
 
 1. **[Code](https://github.com/jquery-boilerplate/patterns/blob/master/patterns/jquery.best.options.plugin-boilerplate.js)**
-2. **[Usage](https://github.com/jquery-boilerplate/patterns/blob/master/index-best-options.html)**
+2. **[Usage](https://github.com/jquery-boilerplate/jquery-patterns/blob/master/demos/index-best-options.html)**
 
 ### Further Reading
 
