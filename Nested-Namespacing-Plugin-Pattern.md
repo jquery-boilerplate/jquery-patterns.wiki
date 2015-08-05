@@ -15,5 +15,5 @@ Objects (or, rather, object literals) can be used to create nested namespaces, s
 
 * “[Namespacing in JavaScript](http://javascriptweblog.wordpress.com/2010/12/07/namespacing-in-javascript/),” Angus Croll
 * “[Use Your $.fn jQuery Namespace](http://ryanflorence.com/use-your-fn-jquery-namespace/),” Ryan Florence
-* “[JavaScript Namespacing](http://michaux.ca/articles/javascript-namespacing),” Peter Michaux
+* “[JavaScript Namespacing](http://peter.michaux.ca/articles/javascript-namespacing),” Peter Michaux
 * “[Modules and namespaces in JavaScript](http://www.2ality.com/2011/04/modules-and-namespaces-in-javascript.html),” Axel Rauschmayer
