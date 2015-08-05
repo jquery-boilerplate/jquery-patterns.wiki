@@ -31,7 +31,7 @@ $( ".items" ).draggable();
 And so on. We may well have a preference for one of these approaches, but it is just another variation worth being aware of.
 
 1. **[Code](https://github.com/jquery-boilerplate/patterns/blob/master/patterns/jquery.highly-configurable.plugin.boilerplate.js)**
-2. **[Usage](https://github.com/jquery-boilerplate/patterns/blob/master/index-highly-configurable.html)**
+2. **[Usage](https://github.com/jquery-boilerplate/jquery-patterns/blob/master/demos/index-highly-configurable.html)**
 
 ### Further Reading
 
