@@ -42,7 +42,7 @@ While most of the patterns below will be explained, I recommend reading through 
 
 I should also mention that none of this would be possible without the previous work, input and advice of other members of the jQuery community. I’ve listed them inline with each pattern so that one can read up on their individual work if interested.
 
-### 1. **["A Lightweight Start" Pattern](https://github.com/jquery-boilerplate/patterns/wiki/'A-Lightweight-Start'-Pattern)**
+### 1. **["A Lightweight Start" Pattern](https://github.com/jquery-boilerplate/jquery-patterns/wiki/%22A-Lightweight-Start%22-Pattern)**
 ### 2. **[“Complete” Widget Factory Pattern](https://github.com/jquery-boilerplate/patterns/wiki/%E2%80%9CComplete%E2%80%9D-Widget-Factory-Pattern)**
 ### 3. **[Nested Namespacing Plugin Pattern](https://github.com/jquery-boilerplate/patterns/wiki/Nested-Namespacing-Plugin-Pattern)**
 ### 4. **[Custom Events Plugin Pattern With The Widget Factory](https://github.com/jquery-boilerplate/patterns/wiki/Custom-Events-Plugin-Pattern-With-The-Widget-Factory)**
