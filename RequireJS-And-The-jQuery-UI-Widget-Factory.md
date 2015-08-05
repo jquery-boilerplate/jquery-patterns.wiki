@@ -13,7 +13,7 @@ In the boilerplate pattern below, we demonstrate how an AMD (and thus RequireJS)
 * Includes a quick tip on adjustments that we can make to our widget module if we wish to later pass it through to the RequireJS optimizer.
 
 1. **[Code](https://github.com/jquery-boilerplate/patterns/blob/master/patterns/jquery.widget-factory.requirejs.boilerplate.js)**
-2. **[Usage](https://github.com/jquery-boilerplate/patterns/blob/master/index-widget-factory.requirejs.html)**
+2. **[Usage](https://github.com/jquery-boilerplate/jquery-patterns/blob/master/demos/index-widget-factory.requirejs.html)**
 
 Main.js
 
