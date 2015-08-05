@@ -13,4 +13,4 @@ In the following jQuery UI widget factory pattern, we’ll implement a basic cus
 
 ### Further Reading
 
-* “[Communication Between jQuery UI Widgets](http://www.devpatch.com/2010/03/communication-between-jquery-ui-widgets/),” Benjamin Sternthal
+* “[Communication Between jQuery UI Widgets](http://www.devpatch.com/articles/2010-03-22-communication-between-jquery-ui-widgets/),” Benjamin Sternthal
