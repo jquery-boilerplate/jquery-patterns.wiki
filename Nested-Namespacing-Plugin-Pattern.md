@@ -9,7 +9,7 @@ JavaScript doesn't really have built-in support for namespaces as other language
 Objects (or, rather, object literals) can be used to create nested namespaces, such as `namespace.subnamespace.pluginName` and so on. But to keep things simple, the namespacing boilerplate below should show us everything we need to get started with these concepts.
 
 1. **[Code](https://github.com/jquery-boilerplate/patterns/blob/master/patterns/jquery.namespace.plugin-boilerplate.js)**
-2. **[Usage](https://github.com/jquery-boilerplate/patterns/blob/master/index-namespace.html)**
+2. **[Usage](https://github.com/jquery-boilerplate/jquery-patterns/blob/master/demos/index-namespace.html)**
 
 ### Further Reading
 
