@@ -9,7 +9,7 @@ The basic idea here is that objects in a page can publish event notifications wh
 In the following jQuery UI widget factory pattern, we’ll implement a basic custom event-based Publish/Subscribe system that allows our plugin to subscribe to event notifications from the rest of our application, which will be responsible for publishing them.
 
 1. **[Code](https://github.com/jquery-boilerplate/patterns/blob/master/patterns/jquery.customevents.plugin-boilerplate.js)**
-2. **[Usage](https://github.com/jquery-boilerplate/patterns/blob/master/index-custom-events.html)**
+2. **[Usage](https://github.com/jquery-boilerplate/jquery-patterns/blob/master/demos/index-custom-events.html)**
 
 ### Further Reading
 
