@@ -12,7 +12,7 @@ Let’s begin our deeper look at plugin patterns with something basic that follo
 * A lightweight wrapper around the constructor, which helps to avoid issues such as multiple instantiations.
 * Adherence to the jQuery core style guidelines for maximized readability.
 
-1. **[Code](https://github.com/jquery-boilerplate/boilerplate/blob/master/jquery.boilerplate.js)**
+1. **[Code](https://github.com/jquery-boilerplate/boilerplate/blob/master/src/jquery.boilerplate.js)**
 2. **[Usage](https://github.com/jquery-boilerplate/patterns/blob/master/index-basic-plugin.html)**
 
 ### Further Reading
